@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiAppEventos.Views.ResumoEvento"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#121212">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Resumo do Evento"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White" />
+
+            <Frame Padding="20"
+                   BackgroundColor="#1E1E1E"
+                   CornerRadius="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="14">
+
+                    <Label Text="Nome do Evento"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding Nome}"
+                           TextColor="White"
+                           FontSize="18" />
+
+
+                    <Label Text="Local"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding Local}"
+                           TextColor="White" />
+
+
+                    <Label Text="Período"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+
+                    <HorizontalStackLayout>
+                        <Label Text="Início: "
+                               TextColor="White" />
+                        <Label Text="{Binding DataInicio, StringFormat='{0:dd/MM/yyyy}'}"
+                               TextColor="White" />
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout>
+                        <Label Text="Fim: "
+                               TextColor="White" />
+                        <Label Text="{Binding DataFim, StringFormat='{0:dd/MM/yyyy}'}"
+                               TextColor="White" />
+                    </HorizontalStackLayout>
+
+
+                    <Label Text="Duração do Evento"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding DuracaoDias}"
+                           TextColor="White" />
+
+
+                    <Label Text="Número de Participantes"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding Participantes}"
+                           TextColor="White" />
+
+
+                    <Label Text="Custo Total"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+
+                    <Label Text="{Binding CustoTotal, StringFormat='R$ {0:F2}'}"
+                           TextColor="White"
+                           FontSize="20"
+                           FontAttributes="Bold" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Voltar"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="15"
+                    HeightRequest="50" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

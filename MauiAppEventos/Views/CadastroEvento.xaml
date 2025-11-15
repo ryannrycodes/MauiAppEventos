@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiAppEventos.Views.CadastroEvento"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#121212">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Cadastro de Evento"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="White" />
+
+            <Frame Padding="20"
+                   BackgroundColor="#1E1E1E"
+                   CornerRadius="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="14">
+
+                    <Label Text="Nome do Evento"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Entry Text="{Binding Nome}"
+                           TextColor="White"
+                           BackgroundColor="#2C2C2C"
+                           Placeholder="Digite o nome do evento"
+                           PlaceholderColor="#AAAAAA"
+                           HeightRequest="40"
+                           HorizontalOptions="FillAndExpand"
+                           Margin="0,0,0,5"/>
+
+                    <Label Text="Local"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Entry Text="{Binding Local}"
+                           TextColor="White"
+                           BackgroundColor="#2C2C2C"
+                           Placeholder="Digite o local do evento"
+                           PlaceholderColor="#AAAAAA"
+                           HeightRequest="40"
+                           HorizontalOptions="FillAndExpand"
+                           Margin="0,0,0,5"/>
+
+                    <Label Text="Data de Início"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <DatePicker Date="{Binding DataInicio}"
+                                Format="dd/MM/yyyy"
+                                TextColor="White"
+                                BackgroundColor="#2C2C2C"
+                                HeightRequest="40"/>
+
+                    <Label Text="Data de Término"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <DatePicker Date="{Binding DataFim}"
+                                Format="dd/MM/yyyy"
+                                TextColor="White"
+                                BackgroundColor="#2C2C2C"
+                                HeightRequest="40"/>
+
+                    <Label Text="Número de Participantes"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Entry Text="{Binding Participantes}"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           BackgroundColor="#2C2C2C"
+                           Placeholder="0"
+                           PlaceholderColor="#AAAAAA"
+                           HeightRequest="40"/>
+
+                    <Label Text="Custo por Participante"
+                           TextColor="#512BD4"
+                           FontAttributes="Bold" />
+                    <Entry Text="{Binding CustoPorParticipante}"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           BackgroundColor="#2C2C2C"
+                           Placeholder="R$ 0,00"
+                           PlaceholderColor="#AAAAAA"
+                           HeightRequest="40"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Cadastrar"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="15"
+                    HeightRequest="50"
+                    Clicked="Cadastrar_Clicked" />
+
+            <Button Text="Voltar"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="15"
+                    HeightRequest="50"
+                    Clicked="Voltar_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
